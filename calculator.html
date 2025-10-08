@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+</head>
+<link rel="stylesheet" href="calculator.css">
+<body style="background-color: rgb(239, 242, 243);">
+<div class="container" >
+<div class="push">    
+  <div class="mydiv">
+       <div class="box1">
+        <h2 style="font-size: 30px;margin-left: 20px;color: oldlace;">calculator</h2>
+        <input type="text" id="input">
+       </div>
+       <div class="box2">
+          <div class="div1">
+            <button  id="button1"  >7</button>
+            <button  id="button2" >8</button>
+            <button  id="button3" >9</button>
+            <button onclick="calculate1('DEL')" id="button4" >DEL</button>
+          </div>
+
+           <div class="div2">
+            <button id="button5" >4</button>
+            <button  id="button6" >5</button>
+            <button  id="button7" >6</button>
+            <button  id="button8" style="width: 100px;height: 50px;">+</button>
+           </div>
+
+           <div class="div3">
+            <button  id="button9" >1</button>
+            <button  id="button10" >2</button>
+            <button  id="button11" >3</button>
+            <button  id="button12" style="width: 100px;height: 50px;">-</button>
+          </div>
+
+           <div class="div4">
+            <button  id="button13" >.</button>
+            <button  id="button14" >0</button>
+            <button  id="button15" >/</button>
+            <button  id="button16" style="width: 100px;height: 50px;" >X</button>
+          </div>
+
+           <div class="div5">
+            <button id="button17" >RESET</button>
+            <button id="button18" >=</button>
+
+          </div>
+
+       </div>
+  </div>
+ </div> 
+</div>
+ <script src="calculator.js"></script>
+</body>
+</html>
